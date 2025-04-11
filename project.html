@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - Venus Abellanosa</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #a5158c, #42024e);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .pixel-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-size: 20px 20px;
+      background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+      z-index: -2;
+    }
+    .glowing-grid {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0px, rgba(255, 255, 255, 0.05) 1px, transparent 1px, transparent 20px),
+                  repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.05) 0px, rgba(255, 255, 255, 0.05) 1px, transparent 1px, transparent 20px);
+      animation: pulse 5s infinite alternate;
+      z-index: -1;
+    }
+    @keyframes pulse {
+      0% { opacity: 0.3; }
+      100% { opacity: 0.6; }
+    }
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(65, 4, 69, 0.9);
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+      z-index: 1000;
+      font-size: 30px;
+    }
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      transition: 0.3s;
+    }
+    .navbar a:hover {
+      background: #a5158c;
+      border-radius: 5px;
+    }
+    .container {
+      max-width: 1000px;
+      padding: 50px;
+      background: rgba(65, 4, 69, 0.95);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+      border-radius: 20px;
+      text-align: center;
+      margin-top: 100px;
+      width: 90%;
+      font-size: 20px;
+    }
+    h1 {
+      font-size: 2.8em;
+      margin-bottom: 20px;
+      color: #f6dc43;
+    }
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .project {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      padding: 20px;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .project:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+    }
+    .project img {
+      width: 100%;
+      height: auto;
+      max-height: 200px; /* Set a max height to avoid oversized images */
+      object-fit: cover;  /* Keeps aspect ratio */
+    }
+    .project h2 {
+      margin: 15px 0 10px;
+      font-size: 1.5em;
+      color: #f6dc43;
+    }
+    .project p {
+      font-size: 1em;
+      color: #ddd;
+      margin-bottom: 15px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #f6dc43;
+      color: #42024e;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: background 0.3s, transform 0.3s;
+    }
+    .btn:hover {
+      background: #fff;
+      transform: translateY(-3px);
+    }
+    @media (max-width: 768px) {
+      .container {
+        width: 95%;
+        padding: 30px;
+      }
+      .projects {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="pixel-bg"></div>
+  <div class="glowing-grid"></div>
+  <div class="navbar">
+    <a href="homepage.html">Back to Home</a>
+  </div>
+
+  <div class="container">
+    <h1>My Recent Projects</h1>
+    <div class="projects">
+      <div class="project">
+        <img src="images/BooleanProj.png" alt="Project 1">
+        <h2>Boolean Calculator</h2>
+        <p>A project that uses logical expressions using Boolean algebra by creating a calculator.</p>
+        <a href="https://circuitverse.org/users/300135/projects/boolean_logic_project_abellanosa_sumalpong-1a0f647c-73a1-4ba7-af14-4c54f98dd697" target="_blank" class="btn">View Project</a>
+      </div>
+      <div class="project">  <!-- Fixed the class -->
+        <img src="images/favsong.png" alt="Project 2">
+        <h2>Fast Car by Tracy Chapman</h2>
+        <p>A simple small website that contains lyrics from my favorite song</p>
+        <a href="https://binusss.github.io/Fav-Song/Fastcar_by_Tracy.html" class="btn" target="_blank">View Project</a>
+      </div>
+      <div class="project">
+        <img src="images/ecosort2.png" alt="EcoSort">
+        <h2>Project Three</h2>
+        <p>A java project that can sort out, and manage the trash by using the app inventory system.</p>
+        <a href="https://drive.google.com/file/d/1whhjQUPmzIrOzUWTNQ-7M5rNH-nB-hzt/view" class="btn" target="_blank">View Project</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

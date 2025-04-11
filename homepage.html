@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venus Abellanosa | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #a5158c, #42024e);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(65, 4, 69, 0.9);
+            padding: 15px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+            font-size: 30px;
+        }
+        .logo {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #f6dc43;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            transition: 0.3s;
+        }
+        .navbar a:hover {
+            background: #a5158c;
+            border-radius: 5px;
+        }
+        .container {
+            background: rgba(65, 4, 69, 0.9);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+            font-size: 35px;
+        }
+        .container:hover {
+            transform: scale(1.02);
+        }
+        img {
+            border-radius: 50%;
+            border: none;
+            width: 400px;
+            height: 400px;
+            object-fit: cover;
+        }
+        h1, h2 {
+            margin: 15px 0;
+        }
+        h2 {
+            font-size: 1.5em;
+            color: #f6dc43;
+        }
+        .buttons a {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .Linkedin_button { background: #0077b5; }
+        .Github_button { background: #333; }
+        .buttons a:hover {
+            transform: translateY(-3px);
+            opacity: 0.8;
+        }
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+            }
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <span class="logo">Venus Portfolio</span>
+        <div>
+            <a href="project.html">My Projects</a>
+            <a href="contactpage.html">Contact Me</a>
+        </div>
+    </div>
+    <div class="container">
+        <img src="images/myimage.jpg" alt="Venus" />
+        <h1>I'm Venus Abellanosa</h1>
+        <h2>Musician, Artist & Coder</h2>
+        <div class="buttons">
+            <a class="Linkedin_button" href="https://www.linkedin.com/in/venus-abellanosa-651a8a354/" target="_blank">LinkedIn</a>
+            <a class="Github_button" href="https://github.com/Binusss" target="_blank">GitHub</a>
+        </div>
+    </div>
+</body>
+</html>
